@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Şerif Şadi Şenkule
 
-<!--
-**serifsadi/serifsadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lead Software Engineer / Mobile Team Lead based in Ankara, Türkiye.
 
-Here are some ideas to get you started:
+I work on mobile SDKs, geospatial platforms, and developer tooling. My current focus is MapRays, a geospatial mobile platform including a Kotlin/Android core SDK, MapRays Studio, Flutter and React Native SDK ecosystems, and supporting geospatial libraries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- Mobile SDK architecture
+- Kotlin / Android / Jetpack Compose
+- Flutter and React Native ecosystems
+- GIS, 2D/3D mapping, and geospatial data
+- CI/CD, release automation, and developer experience
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/serifsadi
+- Website: https://serifsadi.dev
